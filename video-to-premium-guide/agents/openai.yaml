@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频付费教程生成器"
+  short_description: "把文案或视频整理成文字、图片、视频、链接上传包与完整 DOCX"
+  default_prompt: "使用 $video-to-premium-guide 把这份文案或视频整理成可直接插入商品编辑器的文字、图片、视频、链接上传包，并生成完整黑白 DOCX。"
