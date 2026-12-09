@@ -1,51 +1,19 @@
-# video-to-premium-guide
+# 销售AI口播底膜
 
-把中文短视频脚本或本地视频整理成可直接上传的付费图文商品：
+把人物参考和场景参考做成一组定妆图。选定画面后，用它生成固定机位的 10 秒中文口播底膜。
 
-- 免费区：2–3 个前后对比案例、可复制模板、完整提示词系统、AI 学习群讨论与公益分析；
-- 付费区：完整操作与参数、视频同款画布、排错系统、Skill 调用效果、1V1 解答；
-- 交付：四类后台上传包（文字、图片、视频、链接）和完整黑白飞书式 DOCX；
-- 图片：正文优先 16:9 横图，两个锁定二维码保持方形原图；
-- 默认不输出 HTML。
+- [技能说明与口播提示词](digital-human-base/SKILL.md)
+- [分类背景素材库](digital-human-base/assets/backgrounds/README.md)
+- [场景总览](digital-human-base/assets/backgrounds/preview.jpg)
 
-## 安装
+## 在 Codex 里使用
 
-将仓库中的 `video-to-premium-guide` 文件夹复制到个人 Codex 技能目录：
+1. 下载仓库，把 `digital-human-base` 文件夹放入 `~/.codex/skills/`。
+2. 重新打开 Codex，在对话里调用 `$digital-human-base`，提供人物参考并选一个场景。
+3. 先看定妆图，确认脸、视线、构图和光线。选定一张后，再生成对应的口播视频。
 
-```text
-~/.codex/skills/video-to-premium-guide
-```
+Codex 内的定妆图统一调用内置生图工具。在其他环境可配置自己的生图 API Key；视频生成使用所选服务的独立配置。
 
-重新打开 Codex 会话后即可调用。
+## 默认口播要求
 
-## 使用输入
-
-建议提供：
-
-- 短视频脚本或原始视频；
-- 真实的使用前、使用后素材；
-- 视频同款画布链接；
-- Skill 调用链接；
-- 可选的步骤截图、演示视频和补充链接。
-
-## 主要输出
-
-```text
-output/
-├── complete-guide.docx
-├── content-spec.json
-├── upload-pack/
-│   ├── upload-order.md
-│   ├── upload-order.json
-│   ├── 01-text/
-│   ├── 02-images/
-│   ├── 03-videos/
-│   └── 04-links/links.json
-└── UNRESOLVED_PLACEHOLDERS.txt
-```
-
-`UNRESOLVED_PLACEHOLDERS.txt` 只在正式链接、价格或支持规则尚未补齐时出现。
-
-## 公开素材说明
-
-仓库包含固定的个人微信二维码与 AI 学习群二维码，供团队制作物料时直接调用。不得重绘、裁切、装饰或遮挡二维码。
+9:16 竖屏，固定机位，10 秒。人物看镜头说约 25 字的普通话，保留自然眨眼和轻微微笑，手势跟着语句重音，视线稳定。
