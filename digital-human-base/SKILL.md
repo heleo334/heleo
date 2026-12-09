@@ -1,15 +1,22 @@
 ---
 name: digital-human-base
-description: Use when the user asks for a reusable talking-avatar base clip, 数字人口播底模或底膜, 人物和背景定妆, or a new talking base for a named person and scene.
+description: Use when the user asks for 销售AI口播底膜、数字人口播底模、人物和背景定妆, or a reusable talking-avatar base clip for a named person and scene.
 ---
 
-# 数字人口播底模
+# 销售AI口播底膜
+
+## 生图环境
+
+- 在 Codex 内运行本技能时，定妆图的生成和修改一律直接调用 Codex 自带的生图工具 `image_gen`。即使本机设有外部生图 API Key，也使用内置工具。内置工具不可用时停在生图环节，说明阻塞。
+- 在 Codex 以外运行时，可用已配置的生图服务和用户自己的 API Key。通过环境变量、密钥管理器或该工具的本地配置读取。生图和视频生成使用各自服务的密钥。
 
 ## 留存参考
 
 - 分别登记人物参考、场景参考、人物场景定妆图和视频成品。记录名称、来源、版本或日期以及可读路径。优先复用用户已选的人物和场景资料。可以索引已有文件，避免重复拷贝。灰模场景可以作布景、光影和构图参考。
 - 优先查项目现有的底模素材索引。用现有视频作人物参考时，选清楚的正面或微转头帧，双眼朝镜头，脸部无遮挡，嘴型自然。确认场景参考对应用户指定的光影、机位和道具。
 - 人物或场景有多个版本时，优先使用本轮明确选定的版本。确实无法确定时，只核实有歧义的对象。
+
+- 需要复用背景时，按类别查 [背景素材库](assets/backgrounds/README.md)。
 
 ## 先给用户看定妆图
 
